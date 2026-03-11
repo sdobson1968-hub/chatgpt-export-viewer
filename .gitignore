@@ -1,0 +1,17 @@
+# ChatGPT export data — never commit your conversations!
+conversations-*.json
+*.zip
+
+# Generated output
+chatgpt_conversations.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
